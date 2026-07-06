@@ -29,6 +29,12 @@
       "name": "werty",
       "plan_tier": "free",
       "created_at": "2026-07-03T14:42:44.040Z"
+    },
+    {
+      "id": "org_il8se8a",
+      "name": "qwertyu",
+      "plan_tier": "free",
+      "created_at": "2026-07-03T15:22:33.153Z"
     }
   ],
   "users": [
@@ -211,6 +217,26 @@
       "id": "user_0lidqbh",
       "password_hash": "43a0d17178a9d26c9e0fe9a74b0b45e38d32f27aed887a008a54bf6e033bf7b9",
       "created_at": "2026-07-03T14:42:44.042Z"
+    },
+    {
+      "org_id": "org_il8se8a",
+      "role": "fleet_manager",
+      "name": "Driver3",
+      "phone": "123456789000",
+      "preferred_language": "hindi",
+      "id": "user_qzrlbi2",
+      "password_hash": "9a900403ac313ba27a1bc81f0932652b8020dac92c234d98fa0b06bf0040ecfd",
+      "created_at": "2026-07-03T15:22:33.157Z"
+    },
+    {
+      "org_id": "org_il8se8a",
+      "role": "driver",
+      "name": "qwertghj",
+      "phone": "512345678",
+      "preferred_language": "hindi",
+      "id": "user_hqhryiy",
+      "password_hash": "43a0d17178a9d26c9e0fe9a74b0b45e38d32f27aed887a008a54bf6e033bf7b9",
+      "created_at": "2026-07-03T15:23:06.718Z"
     }
   ],
   "vehicles": [
